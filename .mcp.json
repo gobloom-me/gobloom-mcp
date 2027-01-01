@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gobloom": {
+      "type": "http",
+      "url": "https://mcp.gobloom.me/mcp"
+    }
+  }
+}
