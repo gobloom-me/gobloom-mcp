@@ -1,6 +1,7 @@
 # GoBloom MCP Server
 
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GoBloom&connectorUrl=https%3A%2F%2Fmcp.gobloom.me%2Fmcp)
+[![GoBloom MCP connector](https://glama.ai/mcp/connectors/io.github.gobloom-me/gobloom/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gobloom-me/gobloom)
 
 **GoBloom** is a hosted website CMS with a remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for Claude, ChatGPT, and other MCP clients. Build, design, check, and publish a professional website by chatting with your own AI assistant — GoBloom hosts it, checks safety, speed, SEO and structured data, and keeps every published version so any change can be undone.
 
