@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gobloom-me/gobloom",
+  "title": "GoBloom",
+  "description": "Build, design, and publish professional websites from Claude or ChatGPT via GoBloom's hosted CMS.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gobloom.me/connector",
+  "repository": {
+    "url": "https://github.com/gobloom-me/gobloom-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://gobloom.me/apple-touch-icon.png",
+      "mimeType": "image/png"
+    },
+    {
+      "src": "https://gobloom.me/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gobloom.me/mcp"
+    }
+  ]
+}
